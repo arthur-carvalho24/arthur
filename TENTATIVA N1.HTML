@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>TENTATIVA N1</title>
+    <style>
+        body {
+            background-color: #fe9afd;
+            font-family: Arial;
+            text-align: center;
+            padding-top: 100px;
+        }
+
+        h1 {
+            color: #cc052f;
+            font-size: 40px;
+        }
+
+        button {
+            background-color: #ff6b6b;
+            color :#940088;
+            font-size: 24px;
+            padding: 15px 30px;
+            border: none;
+            border-radius: 12px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #ff4757;
+        }
+
+        #mensagem {
+            font-size: 28px;
+            margin-top: 30px;
+            color: #bc001c;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>MINHA PRIMEIRA TENTATIVA</h1>
+    <p>Clique no botão abaixo e veja a mágica acontecer!</p>
+
+    <button onclick="fazerMagica()">Clique em mim!</button>
+
+    <p id="mensagem"></p>
+
+    <script>
+        function fazerMagica() {
+            // Muda a cor de fundo
+            document.body.style.backgroundColor = "#66adff";
+
+            // Mostra a mensagem
+            document.getElementById("mensagem").innerText = "OII AMOR, VOCE É O AMOR DA MINHA VIDA!!!";
+        }
+    </script>
+
+</body>
+</html>
